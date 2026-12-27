@@ -1,0 +1,13 @@
+/* 런지트 디자인 값은 전부 여기에만 있다. 디자인이 바뀌면 이 파일만 고친다. */
+@font-face { font-family: 'RUNGIT Sans'; src: url('./app/rungit-sans.woff') format('woff'); font-weight: 400 900; font-display: swap; }
+:root {
+  --blue: #174EFF; --lime: #C4FF35; --orange: #FF713B; --bg: #080D20; --card: #151D36; --text: #FFFFFF; --sub: #A5AEC4;
+  --card-2: #212C50; --line: #33406B; --on-lime: #080D20; --on-orange: #080D20; --on-blue: #FFFFFF; --danger: #FF8E73;
+  --font: 'RUNGIT Sans', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  --t-mega: 84px; --t-hero: 44px; --t-title: 26px; --t-num: 28px; --t-head: 18px; --t-body: 15px; --t-small: 13px;
+  --r-card: 22px; --r-btn: 18px; --r-chip: 12px; --r-frame: 44px;
+  --gap: 12px; --gap-in: 8px; --gap-section: 32px; --pad: 20px; --nav-h: 68px;
+  --glow-lime: 0 0 26px rgba(196,255,53,.32); --glow-blue: 0 10px 40px rgba(23,78,255,.45);
+  --ease: cubic-bezier(.2,.8,.2,1); --fast: .18s; --slow: .42s;
+  --safe-t: env(safe-area-inset-top, 0px); --safe-b: env(safe-area-inset-bottom, 0px);
+}
